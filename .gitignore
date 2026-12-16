@@ -1,0 +1,5 @@
+myvenv/
+logs/
+NewProject/target/
+NewProject/dbt_packages/
+NewProject/logs/
